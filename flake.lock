@@ -28,11 +28,11 @@
         "zon2nix": "zon2nix"
       },
       "locked": {
-        "lastModified": 1798044313,
-        "narHash": "sha256-2yANtBn1PYGUTm/5rUhad4FzEc/EAN3z789AxuCQsQI=",
+        "lastModified": 1798135535,
+        "narHash": "sha256-MHAH9gKy9R7CxBkxfn9qjmqK9TPC/e0QWC5E8LQWT3I=",
         "owner": "ghostty-org",
         "repo": "ghostty",
-        "rev": "3b9972e41e7644502d808d324c3ba61697d490cd",
+        "rev": "44d45fd828674ec65077366c9aa725a7e4741c71",
         "type": "github"
       },
       "original": {
@@ -355,11 +355,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1798051317,
-        "narHash": "sha256-QbgbnYUoSAtFzTlZBcTBNNHDYt1JoTwiRlNo986jJRg=",
+        "lastModified": 1798127012,
+        "narHash": "sha256-0eVXGJDWyx+pCCOQWxJ0EXFXcjaVo6yTNJaLWa00o1Y=",
         "owner": "vicinaehq",
         "repo": "vicinae",
-        "rev": "157b02d34e804629dcebce57a88b93a912298559",
+        "rev": "2180e79e01ad017a2590c7a1063bc846ccd25e11",
         "type": "github"
       },
       "original": {
@@ -404,11 +404,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798051317,
-        "narHash": "sha256-QbgbnYUoSAtFzTlZBcTBNNHDYt1JoTwiRlNo986jJRg=",
+        "lastModified": 1798127012,
+        "narHash": "sha256-0eVXGJDWyx+pCCOQWxJ0EXFXcjaVo6yTNJaLWa00o1Y=",
         "owner": "vicinaehq",
         "repo": "vicinae",
-        "rev": "157b02d34e804629dcebce57a88b93a912298559",
+        "rev": "2180e79e01ad017a2590c7a1063bc846ccd25e11",
         "type": "github"
       },
       "original": {
